@@ -1,0 +1,32 @@
+h2 {
+  font-family: Poppins !important;
+}
+
+* {
+  font-family: figtree !important;
+}
+
+/* Ensure long text breaks correctly without forcing pre-wrap vertical spacing */
+.markdown-content,
+.markdown-body,
+p,
+div {
+  overflow-wrap: break-word;
+  word-wrap: break-word;
+}
+
+/* TIGHTEN SPACING: Reduce gap between headers and paragraphs */
+h1,
+h2,
+h3,
+h4,
+h5,
+h6 {
+  margin-bottom: 0.1em !important;
+  margin-top: 1em !important;
+}
+
+p {
+  margin-top: 0 !important;
+  margin-bottom: 1em !important;
+}

@@ -1,0 +1,8 @@
+Character Presence Distribution
+================================
+TOTAL_MENTIONS=37
+
+1) ALICE  : 28   (75.68%)
+2) RABBIT : 6    (16.22%)
+3) CAT    : 1    (2.70%)
+4) SISTER : 2    (5.41%)

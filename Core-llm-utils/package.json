@@ -1,0 +1,15 @@
+{
+    "name": "core-llm-utils",
+    "version": "1.0.0",
+    "description": "Core utilities for LLM projects including Robust JSON Parser and Auditor",
+    "main": "src/parser.js",
+    "scripts": {
+        "test": "jest"
+    },
+    "keywords": [],
+    "author": "",
+    "license": "ISC",
+    "devDependencies": {
+        "jest": "^29.7.0"
+    }
+}
